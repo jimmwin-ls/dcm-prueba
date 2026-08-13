@@ -11,7 +11,7 @@ app = Flask(__name__)
 CORS(app)  # Habilita CORS para el frontend
 
 # --- CONFIGURACIÓN DESDE VARIABLES DE ENTORNO ---
-S3_BUCKET = os.environ.get('S3_BUCKET', 'dcm602-docs-tu-nombre')
+S3_BUCKET = os.environ.get('S3_BUCKET', 'dcm602-docs')
 REGION = os.environ.get('AWS_REGION', 'us-east-1')
 
 # Credenciales de RDS desde variables de entorno
